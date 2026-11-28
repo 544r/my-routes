@@ -1,1 +1,60 @@
+# ==========================================
+# 个人自定义拦截列表 (rules/reject.list)
+# ==========================================
 
+# --- vivo 基础遥测与数据统计 (stsdk) ---
+DOMAIN-SUFFIX,onrt-stsdk.vivo.com.cn
+DOMAIN-SUFFIX,bronrt.stsdk.vivo.com.cn
+DOMAIN-SUFFIX,ort-stsdk.vivo.com.cn
+DOMAIN-SUFFIX,nrt-stsdk.vivo.com.cn
+
+# --- vivo 系统监控与运行状态上报 ---
+DOMAIN-SUFFIX,moni-onrt-stsdk.vivo.com.cn
+DOMAIN-SUFFIX,moni-ort-stsdk.vivo.com.cn
+DOMAIN-SUFFIX,moni-prt-stsdk.vivo.com.cn
+DOMAIN-SUFFIX,moni-pnrt-stsdk.vivo.com.cn
+
+# --- vivo 隐私/权限状态上报 ---
+DOMAIN-SUFFIX,ecprivacyonrt-stsdk.vivo.com.cn
+DOMAIN-SUFFIX,ecprivacyort-stsdk.vivo.com.cn
+DOMAIN-SUFFIX,ecprivacyprt-stsdk.vivo.com.cn
+DOMAIN-SUFFIX,ecprivacypnrt-stsdk.vivo.com.cn
+
+# --- vivo 行为数据与埋点上报 ---
+DOMAIN-SUFFIX,abeacdataort-stsdk.vivo.com.cn
+DOMAIN-SUFFIX,abeacdataonrt-stsdk.vivo.com.cn
+
+# --- vivo 应用商店埋点统计 ---
+DOMAIN-SUFFIX,appstoreort-stsdk.vivo.com.cn
+DOMAIN-SUFFIX,appstoreprt-stsdk.vivo.com.cn
+DOMAIN-SUFFIX,appstoreonrt-stsdk.vivo.com.cn
+
+# --- vivo 推送与风控/性能统计 ---
+DOMAIN-SUFFIX,vpushonrt-stsdk.vivo.com.cn
+DOMAIN-SUFFIX,vpushort-stsdk.vivo.com.cn
+DOMAIN-SUFFIX,pfpdonrt-stsdk.vivo.com.cn
+
+# --- vivo 广告与错误日志上报 ---
+# 广告日志上报
+DOMAIN-SUFFIX,adlog.vivo.com.cn
+# 广告请求接口
+DOMAIN-SUFFIX,adreq.vivo.com.cn
+# 系统错误日志上报
+DOMAIN-SUFFIX,err-up.vivo.com.cn
+
+# --- vivo 内容审核与反诈检测 ---
+# 谛听内容审核 / 安全检查
+DOMAIN-SUFFIX,isecure.vivo.com.cn
+# 反诈检测
+DOMAIN-SUFFIX,antifraudweb.vivo.com.cn
+# 反诈检测（预发环境）
+DOMAIN-SUFFIX,antifraudweb-pre.vivo.com.cn
+
+# --- 第三方云查杀与反诈上报 ---
+# 360 云查杀（封了不影响本地库）
+DOMAIN-SUFFIX,msch.f.360.cn
+# 腾讯反诈上报（封了无感）
+DOMAIN-SUFFIX,api.telesafe.qq.com
+
+# --- 可选兜底：想把以后新增的 *-stsdk.vivo.com.cn 也一锅端的话，去掉下面这行前面的 # ---
+# DOMAIN-KEYWORD,-stsdk.vivo.com.cn
